@@ -1,4 +1,4 @@
-# RAG-Python-Tutorial-QA
+# PDF-Itelligence-RAG
 
 📚 Retrieval-Augmented Generation (RAG) pipeline over a PDF using LangChain, FAISS, MiniLM embeddings and Qwen2.5-0.5B-Instruct
 
@@ -70,7 +70,7 @@ The project follows a complete RAG workflow:
 
 - Result: **3,080 chunks**, each keeping its original metadata (source, page number, etc.)
 
-> The very small chunk size was chosen to demonstrate the splitter. See [Observations and Limitations](#-observations-and-limitations) for its effect on retrieval quality.
+> The very small chunk size was chosen to demonstrate the splitter. See Observations and Limitations for its effect on retrieval quality.
 
 ## 🔢 Embeddings and Vector Store
 
