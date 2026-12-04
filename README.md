@@ -1,4 +1,4 @@
-# PDF-Itelligence-RAG
+# PDF-Intelligence-RAG
 
 📚 Retrieval-Augmented Generation (RAG) pipeline over a PDF using LangChain, FAISS, MiniLM embeddings and Qwen2.5-0.5B-Instruct
 
