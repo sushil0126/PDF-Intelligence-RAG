@@ -151,9 +151,9 @@ For every question, the pipeline recorded the generated answer, retrieved contex
 ```
 RAG-Python-Tutorial-QA
 │
+├── README.md 
 ├── Tutorial_for_Python.pdf
-├── document_Q&A_RAG.ipynb
-└── README.md
+└── document_Q&A_RAG.ipynb
 ```
 
 ## 🚀 How to Run the Project
